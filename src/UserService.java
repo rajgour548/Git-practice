@@ -1,7 +1,7 @@
 public class UserService {
 
     public void createUser() {
-        System.out.println("User created successsfully");
+        System.out.println("User registered successsfully");
     }
 
     public void getUser() {
