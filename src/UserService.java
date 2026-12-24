@@ -7,4 +7,7 @@ public class UserService {
     public void getUser() {
         System.out.println("Fetching user");
     }
+    public void deleteUser() {
+        System.out.println("User deleted");
+    }
 }
