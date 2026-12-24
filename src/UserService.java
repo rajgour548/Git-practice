@@ -10,4 +10,7 @@ public class UserService {
     public void deleteUser() {
         System.out.println("User deleted");
     }
+    public void sendWelcomeEmail() {
+        System.out.println("Welcome email sent");
+    }
 }
