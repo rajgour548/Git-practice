@@ -5,7 +5,7 @@ public class UserService {
     }
 
     public void getUser() {
-        System.out.println("Fetching user");
+        System.out.println("Fetching user from feature");
     }
     public void deleteUser() {
         System.out.println("User deleted");
