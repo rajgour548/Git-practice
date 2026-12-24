@@ -10,4 +10,7 @@ public class UserService {
     public void deleteUser() {
         System.out.println("User deleted");
     }
+    public void updateUser() {
+        System.out.println("User updated");
+    }
 }
