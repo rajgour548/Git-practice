@@ -10,6 +10,15 @@ public class UserService {
     public void deleteUser() {
         System.out.println("User deleted");
     }
+    public void updateUser() {
+        System.out.println("User updated");
+    }
+    public void blockUser() {
+        System.out.println("User blocked");
+    }
+    public void searchUser() {
+        System.out.println("Searching user");
+    }
     public void sendWelcomeEmail() {
         System.out.println("Welcome email sent");
     }
