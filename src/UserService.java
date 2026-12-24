@@ -16,4 +16,7 @@ public class UserService {
     public void blockUser() {
         System.out.println("User blocked");
     }
+    public void searchUser() {
+        System.out.println("Searching user");
+    }
 }
