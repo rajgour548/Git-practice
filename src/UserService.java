@@ -19,4 +19,7 @@ public class UserService {
     public void searchUser() {
         System.out.println("Searching user");
     }
+    public void sendWelcomeEmail() {
+        System.out.println("Welcome email sent");
+    }
 }
