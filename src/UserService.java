@@ -13,4 +13,7 @@ public class UserService {
     public void updateUser() {
         System.out.println("User updated");
     }
+    public void blockUser() {
+        System.out.println("User blocked");
+    }
 }
